@@ -1,5 +1,3 @@
-# Debug Log
-
 This is an advanced topic. For more general help, refer to the [Common Issue](https://github.com/Misunderstood-Wookiee/Mules-and-Warehouses-Extended/wiki/Common-Issues) page.
 
 In debug mode, the mod will generate a log file for each mule which can be examined with Notepad detailing the operation of the mule, which may help if it appears to be behaving in an unexpected manner.
